@@ -1,0 +1,21 @@
+{
+  "name": "bitsquish",
+  "version": "1.0.0",
+  "description": "Calculate attachment budgets, check file size limits and choose on-device compression settings from typed numbers without opening files.",
+  "author": {
+    "name": "KritXlabs LLP",
+    "email": "foundingteam@kritxlabs.com",
+    "url": "https://bitsquish.app/"
+  },
+  "homepage": "https://bitsquish.app/",
+  "license": "Proprietary",
+  "keywords": [
+    "compression",
+    "attachments",
+    "privacy",
+    "photos",
+    "pdf",
+    "video"
+  ],
+  "displayName": "Bitsquish"
+}
